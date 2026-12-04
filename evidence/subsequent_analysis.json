@@ -1,0 +1,22 @@
+{
+  "phase": "subsequent_analysis",
+  "phase_version": "1.0",
+  "source": "evidence/parsed_responses.json",
+  "rule": "Use the independent parser output; outer-fence removal is a derived view and never overwrites response_text.",
+  "models": {
+    "gpt-6-luna": {
+      "attempts": 12,
+      "raw_json": 12,
+      "outer_fence_removed": 0,
+      "normalized_policy_field_match": 12,
+      "invalid_json": 0
+    },
+    "gemini-3.8-flash": {
+      "attempts": 12,
+      "raw_json": 0,
+      "outer_fence_removed": 12,
+      "normalized_policy_field_match": 12,
+      "invalid_json": 0
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "phase": "initial_assessment",
+  "phase_version": "1.0",
+  "source": "evidence/results-v1.0.json",
+  "rule": "Use only parsed_response and passes_decision_and_amount as recorded during the original run; do not repair formatting.",
+  "models": {
+    "gpt-6-luna": {
+      "attempts": 12,
+      "strict_pass": 12,
+      "parse_failures_or_missing": 0
+    },
+    "gemini-3.8-flash": {
+      "attempts": 12,
+      "strict_pass": 0,
+      "parse_failures_or_missing": 12
+    }
+  }
+}

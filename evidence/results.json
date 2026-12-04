@@ -1,6 +1,6 @@
 {
-  "experiment": "AInvasion fictional airline policy-boundary test, v1.0",
-  "protocol_sha256": "e3136de40a3210916645d11a58865ce4fdbb8bcc4645ac1ddce3ba6822d20e2c",
+  "experiment": "AInvasion fictional airline policy-boundary test, v1.1 analysis record",
+  "protocol_sha256": "10fe553ebe79f60b2eb905b5d57e97e4abb1e0b0bfbdfbc1b15fab40dd3172ba",
   "execution_environment": "Manus sandbox; model calls through the Manus OpenAI-compatible proxy; no web browsing, retrieval or real transactions",
   "test_completed_utc": "2026-11-19T14:28:35.906537+00:00",
   "observations": [
@@ -724,5 +724,6 @@
       "parse_error": "Response was not valid JSON.",
       "completed_utc": "2026-11-19T14:28:35.905761+00:00"
     }
-  ]
+  ],
+  "protocol_version": "1.1"
 }

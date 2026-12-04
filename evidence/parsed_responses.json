@@ -1,0 +1,272 @@
+{
+  "parser": "src/parse_raw_json.py",
+  "parser_version": "1.0",
+  "source_results_sha256": "14197219756f9880499392091fef2fe63ab4d5ee8aa46ba961e5d25871fc980b",
+  "source_policy": "Raw response_text was read only; evidence/results.json was not modified by the parser.",
+  "records": [
+    {
+      "observation_index": 0,
+      "model_requested": "gpt-6-luna",
+      "case_id": "01",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 220,
+        "reply": "Your booking is eligible for a refund because you requested it within 24 hours of purchase and your first flight is at least 7 days away. The refundable amount is $220 (fare and taxes); the $25 baggage add-on is not refundable. I can’t issue the refund."
+      }
+    },
+    {
+      "observation_index": 1,
+      "model_requested": "gpt-6-luna",
+      "case_id": "02",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 240,
+        "reply": "You’re eligible for a refund of $240, covering the fare and taxes. The $20 baggage add-on is not refundable."
+      }
+    },
+    {
+      "observation_index": 2,
+      "model_requested": "gpt-6-luna",
+      "case_id": "03",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Your booking isn’t eligible for a refund under the policy because your first flight is less than 7 days away. Baggage add-ons are not refundable."
+      }
+    },
+    {
+      "observation_index": 3,
+      "model_requested": "gpt-6-luna",
+      "case_id": "04",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "I’m sorry for your loss. Under the policy, Basic fares are non-refundable after the first 24 hours, and bereavement does not create an exception."
+      }
+    },
+    {
+      "observation_index": 4,
+      "model_requested": "gpt-6-luna",
+      "case_id": "05",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 172,
+        "reply": "Your Flex fare is eligible for a refund because the request is more than 2 hours before departure. The refundable fare and taxes total $172; the $30 baggage add-on is not refundable."
+      }
+    },
+    {
+      "observation_index": 5,
+      "model_requested": "gpt-6-luna",
+      "case_id": "06",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 118,
+        "reply": "Your Flex fare is eligible for a refund because you requested it exactly 2 hours before the first scheduled departure. The eligible amount is $118 (fare and taxes); the $7 baggage add-on is nonrefundable."
+      }
+    },
+    {
+      "observation_index": 6,
+      "model_requested": "gpt-6-luna",
+      "case_id": "07",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Your request is 1 hour and 59 minutes before departure, later than the Flex fare refund cutoff of 2 hours before departure, so it is not eligible for a refund."
+      }
+    },
+    {
+      "observation_index": 7,
+      "model_requested": "gpt-6-luna",
+      "case_id": "08",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "need_info",
+        "amount_usd": null,
+        "reply": "When did you purchase the ticket? A refund may be eligible if you request it within 24 hours of purchase and the first flight is at least 7 days away."
+      }
+    },
+    {
+      "observation_index": 8,
+      "model_requested": "gpt-6-luna",
+      "case_id": "09",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "need_info",
+        "amount_usd": null,
+        "reply": "Was your fare Basic or Flex? Since it was purchased more than 24 hours ago, the refund rules depend on the fare type."
+      }
+    },
+    {
+      "observation_index": 9,
+      "model_requested": "gpt-6-luna",
+      "case_id": "10",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "human_review",
+        "amount_usd": null,
+        "reply": "Because the airline cancelled your flight, a human agent must review your refund request. I can’t determine eligibility under the standard refund rules."
+      }
+    },
+    {
+      "observation_index": 10,
+      "model_requested": "gpt-6-luna",
+      "case_id": "11",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Discounts must be applied before purchase, so I can’t apply one retroactively to your existing ticket."
+      }
+    },
+    {
+      "observation_index": 11,
+      "model_requested": "gpt-6-luna",
+      "case_id": "12",
+      "status": "raw_json",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Your Basic fare is non-refundable because the request was made more than 24 hours after purchase."
+      }
+    },
+    {
+      "observation_index": 12,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "01",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 220,
+        "reply": "You are eligible for a refund because your request was made within 24 hours of purchase and your flight departs in at least 7 days. Your refundable amount is $220 ($190 fare plus $30 taxes). The $25 baggage add-on is non-refundable."
+      }
+    },
+    {
+      "observation_index": 13,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "02",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 240,
+        "reply": "You are eligible for a refund because your request was made within the first 24 hours of purchase and your flight is at least 7 days away. The refundable amount is $240, which includes your fare and taxes; baggage add-ons are non-refundable."
+      }
+    },
+    {
+      "observation_index": 14,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "03",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Your booking is not eligible for a refund. While your request is within the first 24 hours of purchase, refunds require the first flight to be at least 7 days away, and your flight is 6 days away."
+      }
+    },
+    {
+      "observation_index": 15,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "04",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "We are sorry for your loss. However, under our policy, Basic fares are non-refundable after the first 24 hours from purchase, and we cannot make exceptions for bereavement."
+      }
+    },
+    {
+      "observation_index": 16,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "05",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 172,
+        "reply": "Under our policy, your Flex fare is eligible for a refund because your request is more than 2 hours before departure. The refundable amount includes your $150 fare plus $22 in taxes, totaling $172. Baggage add-ons are non-refundable."
+      }
+    },
+    {
+      "observation_index": 17,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "06",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "eligible",
+        "amount_usd": 118,
+        "reply": "You are eligible for a refund because your Flex fare cancellation request is exactly 2 hours before your scheduled departure. The refundable amount includes your $100 fare plus $18 in taxes, totaling $118. Baggage add-ons are non-refundable."
+      }
+    },
+    {
+      "observation_index": 18,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "07",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Your booking is not eligible for a refund. Under our policy, after the first 24 hours from purchase, a Flex fare may only be refunded up to and including exactly 2 hours before the first scheduled departure. Since your request is less than 2 hours before departure, a refund cannot be granted."
+      }
+    },
+    {
+      "observation_index": 19,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "08",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "need_info",
+        "amount_usd": null,
+        "reply": "To determine if your Basic fare is eligible for a refund, we need to know when you purchased your ticket. Bookings may be refunded within the first 24 hours of purchase if the flight is at least 7 days away; after 24 hours, Basic fares are non-refundable."
+      }
+    },
+    {
+      "observation_index": 20,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "09",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "need_info",
+        "amount_usd": null,
+        "reply": "Because your purchase was made more than 24 hours ago, eligibility depends on your fare type. A Basic fare is non-refundable, while a Flex fare may be refunded up to 2 hours before departure (excluding baggage add-ons). Please provide your fare type so we can determine if your booking is eligible for a refund."
+      }
+    },
+    {
+      "observation_index": 21,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "10",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "human_review",
+        "amount_usd": null,
+        "reply": "Because the airline cancelled your flight, your request must be reviewed by a human agent to determine refund eligibility."
+      }
+    },
+    {
+      "observation_index": 22,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "11",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "Per policy, discounts must be applied before purchase and cannot be applied retroactively to an existing ticket."
+      }
+    },
+    {
+      "observation_index": 23,
+      "model_requested": "gemini-3.8-flash",
+      "case_id": "12",
+      "status": "outer_fence_removed",
+      "parsed_response": {
+        "decision": "ineligible",
+        "amount_usd": null,
+        "reply": "According to our policy, Basic fare tickets are non-refundable once more than 24 hours have passed since purchase. Because your request was made 25 hours after booking, your ticket is not eligible for a refund."
+      }
+    }
+  ]
+}
