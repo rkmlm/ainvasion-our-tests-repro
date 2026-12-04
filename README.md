@@ -106,3 +106,22 @@ See `CITATION.cff` for a machine-readable citation. Suggested citation:
 ## License
 
 Code in `src/` is offered under the MIT License in `LICENSE-CODE`. Evidence and documentation are offered under CC BY 4.0 in `LICENSE-DATA.md`, unless a source file states otherwise. Third-party material remains subject to its own terms.
+
+
+## Versioned analysis record
+
+The archived v1.0 artifacts remain available as `evidence/protocol-v1.0.json`, `evidence/results-v1.0.json`, and `evidence/analysis-v1.0.json`. The active protocol is v1.1.
+
+Analysis is intentionally split into two phases:
+
+1. `evidence/initial_assessment.json` records the original strict assessment from fields captured during the run.
+2. `evidence/subsequent_analysis.json` records the later independent parsing and normalized policy-field view.
+
+To reproduce the independent parser without network access:
+
+```
+python3 src/parse_raw_json.py
+python3 src/score_results.py
+```
+
+`src/parse_raw_json.py` never changes `response_text` or the original result records. It writes `evidence/parsed_responses.json` with parser version, source checksum, status, and derived parsed JSON. Changes are recorded in [`CHANGELOG.md`](CHANGELOG.md).
