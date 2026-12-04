@@ -23,3 +23,10 @@ A replay should record at minimum the endpoint, requested model, returned model 
 ## Interpretation
 
 This is a small integration experiment, not a statistical benchmark. It does not establish a general ranking, reliability rate, safety guarantee, or suitability for production. The synthetic policy and cases are intentionally narrow. Readers should preserve the distinction between raw parsing, normalized parsing, policy-field accuracy, customer-facing prose quality, and authorization to perform a refund.
+
+
+## Versioning and phase separation
+
+Version 1.0 is preserved in `evidence/*-v1.0.json`. Version 1.1 makes the analysis phases explicit. The initial assessment uses only the fields recorded during the original run. The subsequent analysis is derived independently from each immutable `response_text` by `src/parse_raw_json.py`; it distinguishes raw JSON, one outer Markdown fence, and invalid JSON.
+
+The parser output includes the SHA-256 digest of its input results file. It is a separate artifact and does not rewrite raw response text or the original observations. See `evidence/initial_assessment.json`, `evidence/subsequent_analysis.json`, and `CHANGELOG.md`.
